@@ -1,4 +1,4 @@
-# Safety — Garland SatNav Defence
+# Safety — Xgo SatNav Defence
 
 This is a **non-weapon, non-combat, demo-only** route-planning starter.
 
